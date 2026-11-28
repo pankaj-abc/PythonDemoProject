@@ -5,6 +5,9 @@ class Car:
         self.odometer = 0
         self.time = 0
 
+    def car_color(self):
+        return "White"
+        
     def accelerate(self):
         self.speed += 5
 
