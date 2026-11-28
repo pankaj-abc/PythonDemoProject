@@ -4,6 +4,8 @@ class Bike:
         self.speed = speed
         self.odometer = 0
         self.time = 0
+    def bike_name(self):
+        return "Bike"
 
     def accelerate(self):
         self.speed += 10
